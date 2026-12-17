@@ -3,7 +3,7 @@ module github.com/7cav/api
 go 1.26.0
 
 require (
-	github.com/getsentry/sentry-go v0.50.0
+	github.com/getsentry/sentry-go v0.50.1
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/pb33f/libopenapi v0.45.2
 	github.com/pb33f/libopenapi-validator v0.16.5
